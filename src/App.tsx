@@ -15,7 +15,7 @@ import * as d3 from 'd3';
 // ══════════════════════════════════════════════════════════════════════════════
 // 🔧 CONFIG — PASTE YOUR RENDER URL HERE
 // ══════════════════════════════════════════════════════════════════════════════
-const API_URL = 'https://stock-api-8v8d.onrender.com';
+//const API_URL = 'https://stock-api-8v8d.onrender.com';
 // Replace the above with your actual Render URL, e.g.:
 
 // ══════════════════════════════════════════════════════════════════════════════
